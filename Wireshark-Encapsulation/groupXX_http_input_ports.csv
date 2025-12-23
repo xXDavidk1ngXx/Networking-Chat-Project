@@ -1,0 +1,41 @@
+msg_id,app_protocol,src_port,dst_port,message,timestamp
+1,HTTP,client_browser,web_server,GET /index.html HTTP/1.1,0.015
+2,HTTP,web_server,client_browser,HTTP/1.1 200 OK,0.032
+3,HTTP,client_browser,web_server,GET /style.css HTTP/1.1,0.08
+4,HTTP,web_server,client_browser,HTTP/1.1 200 OK,0.095
+5,HTTP,client_browser,web_server,GET /script.js HTTP/1.1,0.13
+6,HTTP,web_server,client_browser,HTTP/1.1 200 OK,0.16
+7,HTTP,client_browser,web_server,GET /api/user/profile HTTP/1.1,0.21
+8,HTTP,web_server,client_browser,HTTP/1.1 200 OK,0.245
+9,HTTP,client_browser,web_server,POST /api/login HTTP/1.1; body={user},0.3
+10,HTTP,web_server,client_browser,HTTP/1.1 302 Found; Location=/home,0.34
+11,HTTP,client_browser,web_server,GET /home HTTP/1.1,0.39
+12,HTTP,web_server,client_browser,HTTP/1.1 200 OK,0.43
+13,HTTP,client_browser,web_server,GET /images/logo.png HTTP/1.1,0.47
+14,HTTP,web_server,client_browser,HTTP/1.1 200 OK,0.505
+15,HTTP,client_browser,web_server,GET /api/notifications HTTP/1.1,0.56
+16,HTTP,web_server,client_browser,HTTP/1.1 200 OK; body=[3 notifications],0.6
+17,HTTP,client_browser,web_server,"POST /api/message HTTP/1.1; body={""to"":""alice"",""msg"":""hi""}",0.66
+18,HTTP,web_server,client_browser,HTTP/1.1 201 Created,0.705
+19,HTTP,client_browser,web_server,GET /api/message/last HTTP/1.1,0.75
+20,HTTP,web_server,client_browser,"HTTP/1.1 200 OK; body={""msg"":""hi""}",0.79
+21,HTTP,client_browser,web_server,GET /api/user/settings HTTP/1.1,0.84
+22,HTTP,web_server,client_browser,"HTTP/1.1 200 OK; body={""theme"":""dark""}",0.88
+23,HTTP,client_browser,web_server,"PUT /api/user/settings HTTP/1.1; body={""theme"":""light""}",0.93
+24,HTTP,web_server,client_browser,HTTP/1.1 200 OK,0.97
+25,HTTP,client_browser,web_server,GET /api/user/logout HTTP/1.1,1.01
+26,HTTP,web_server,client_browser,HTTP/1.1 204 No Content,1.045
+27,HTTP,client_browser,web_server,GET /login HTTP/1.1,1.09
+28,HTTP,web_server,client_browser,HTTP/1.1 200 OK,1.13
+29,HTTP,client_browser,web_server,POST /api/login HTTP/1.1; body={bad_user},1.18
+30,HTTP,web_server,client_browser,HTTP/1.1 401 Unauthorized,1.225
+31,HTTP,client_browser,web_server,GET /api/health HTTP/1.1,1.27
+32,HTTP,web_server,client_browser,"HTTP/1.1 200 OK; body={""status"":""ok""}",1.31
+33,HTTP,client_browser,web_server,GET /api/items?page=1 HTTP/1.1,1.36
+34,HTTP,web_server,client_browser,HTTP/1.1 200 OK; body=[10 items],1.405
+35,HTTP,client_browser,web_server,GET /api/items?page=2 HTTP/1.1,1.45
+36,HTTP,web_server,client_browser,HTTP/1.1 200 OK; body=[5 items],1.495
+37,HTTP,client_browser,web_server,DELETE /api/message/42 HTTP/1.1,1.54
+38,HTTP,web_server,client_browser,"HTTP/1.1 200 OK; body={""deleted"":true}",1.585
+39,HTTP,client_browser,web_server,GET /api/message/42 HTTP/1.1,1.63
+40,HTTP,web_server,client_browser,HTTP/1.1 404 Not Found,1.675

@@ -1,0 +1,15 @@
+msg_id,app_protocol,src_app,dst_app,message,timestamp
+1,HTTP,client_browser,web_server,GET /index.html HTTP/1.1,0.100
+2,HTTP,web_server,client_browser,HTTP/1.1 200 OK,0.150
+3,HTTP,client_browser,web_server,GET /images/logo.png HTTP/1.1,0.200
+4,HTTP,web_server,client_browser,HTTP/1.1 200 OK,0.250
+5,HTTP,client_browser,web_server,GET /css/styles.css HTTP/1.1,0.260
+6,HTTP,web_server,client_browser,HTTP/1.1 200 OK,0.310
+7,HTTP,client_browser,web_server,POST /api/login user=admin&pass=1234,1.500
+8,HTTP,web_server,client_browser,HTTP/1.1 302 Redirect,1.600
+9,HTTP,client_browser,web_server,GET /dashboard.html HTTP/1.1,1.700
+10,HTTP,web_server,client_browser,HTTP/1.1 200 OK,1.750
+11,HTTP,client_browser,web_server,GET /admin/secret_page.html HTTP/1.1,2.000
+12,HTTP,web_server,client_browser,HTTP/1.1 403 Forbidden,2.050
+13,HTTP,client_browser,web_server,GET /favicon.ico HTTP/1.1,2.200
+14,HTTP,web_server,client_browser,HTTP/1.1 404 Not Found,2.250
