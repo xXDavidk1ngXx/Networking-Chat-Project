@@ -40,13 +40,13 @@ NetworkingCourseProject/
 │   │   ├── menu.py                    # Interactive menu system
 │   │   └── animations.py              # Terminal animations
 │   └── WireShark Documentation/
-│       ├── comprehensive-README.md    # Network analysis docs
+│       ├
 │       └── Picture Documantation/     # Wireshark screenshots
 ├── Wireshark-Encapsulation/           # Network traffic analysis
 │   ├── groupXX_http_capture.pcap      # TCP/IP capture file
 │   ├── groupXX_http_input_ports.csv   # Port mapping data
 │   └── raw_tcp_ip_notebook_fallback_annotated-v1.ipynb
-└── ComputerNetworksProject_v1.docx    # Project documentation
+└── ComputerNetworksProject.md         # Project documentation
 ```
 
 ### Architecture
